@@ -1,0 +1,15 @@
+Object.assign(process.env, {
+  NODE_ENV: 'test',
+  MONGODB_URI: 'mongodb://replaced-by-tests',
+  JWT_SECRET: 'test-secret-that-is-at-least-32-characters-long',
+  JWT_EXPIRES_IN: '1h',
+  TWILIO_ACCOUNT_SID: 'ACtest',
+  TWILIO_AUTH_TOKEN: 'test',
+  TWILIO_VERIFY_SERVICE_SID: 'VAtest',
+  AI_SERVICE_URL: 'http://ai.test',
+  IMAGE_ANALYSIS_URL: '',
+  STT_URL: '',
+  TTS_URL: '',
+  MAX_IMAGE_BYTES: '102400',
+  MAX_AUDIO_BYTES: '102400',
+});

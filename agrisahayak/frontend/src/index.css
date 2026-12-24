@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Mukta", "Noto Sans Devanagari", system-ui, sans-serif;
+  --color-leaf: #1f5c3a;
+  --color-sprout: #e3efe2;
+  --color-field: #f6f8f5;
+  --color-ink: #17231c;
+  --color-line: #d5ddd3;
+}
+
+body { @apply bg-field text-ink text-lg; }
+:focus-visible { @apply outline-3 outline-offset-2 outline-leaf; }

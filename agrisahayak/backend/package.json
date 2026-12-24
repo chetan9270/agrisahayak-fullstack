@@ -1,0 +1,46 @@
+{
+  "name": "agrisahayak-backend",
+  "version": "1.0.0",
+  "description": "AgriSahayak AI main backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --runInBand",
+    "seed:fictional": "node scripts/seed-fictional-schemes.js",
+    "make-admin": "node scripts/promote-admin.js"
+  },
+  "dependencies": {
+    "axios": "^1.23.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "express-validator": "^7.3.2",
+    "form-data": "^4.0.7",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "sharp": "^0.35.6",
+    "swagger-ui-express": "^5.0.1",
+    "twilio": "^6.4.1"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "mongodb-memory-server": "^12.1.0",
+    "supertest": "^7.3.2"
+  },
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "setupFiles": [
+      "<rootDir>/tests/helpers/setupEnv.js"
+    ],
+    "testTimeout": 60000
+  }
+}
